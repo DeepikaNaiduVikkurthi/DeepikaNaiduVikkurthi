@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:deepika.naiduv@mycvcareer.com"><img src="https://img.shields.io/badge/Email-deepika.naiduv%40mycvcareer.com-2563eb?style=flat-square" alt="Email" /></a>
-  <a href="https://REPLACE_WITH_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/deepika-naidu-vikkurthi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square" alt="LinkedIn" /></a>
 </p>
 
 ## About
